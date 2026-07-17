@@ -1,3 +1,5 @@
+//DAY9 => PROJECT 2
+
 package DAY9_PROJECT;
 
 
@@ -7,10 +9,10 @@ public class QuizResult {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        // Step 1: Create an answer-key character array
+        
         char[] answerKey = {'A', 'B', 'C', 'D', 'A', 'B', 'C', 'D', 'A', 'B'};
 
-        // Step 2: Create a response array of the same length
+      
         char[] response = new char[10];
 
         int correct = 0;
@@ -18,7 +20,7 @@ public class QuizResult {
         int unattempted = 0;
         int score = 0;
 
-        // Step 3: Read each response with validation
+       
         System.out.println("Enter student responses (A, B, C, D or X for unattempted):");
 
         for (int i = 0; i < response.length; i++) {
@@ -36,7 +38,7 @@ public class QuizResult {
             }
         }
 
-        // Step 4 & 5: Compare corresponding values
+    
         for (int i = 0; i < answerKey.length; i++) {
             if (response[i] == 'X') {
                 unattempted++;
@@ -48,13 +50,13 @@ public class QuizResult {
             }
         }
 
-        // Step 6: Print the result
+
         System.out.println("\nQUIZ RESULT");
         System.out.println("Correct Answers: " + correct);
         System.out.println("Incorrect Answers: " + incorrect);
         System.out.println("Unattempted: " + unattempted);
         System.out.println("Score: " + score);
 
-        sc.close();
+       
     }
 }

@@ -1,3 +1,5 @@
+//DAY3 => PRJECT 1
+
 package DAY3_PROJECT;
 
 import java.util.Scanner;
@@ -28,7 +30,6 @@ public class AdmissionProfile {
         semester = sc.nextInt();
 
   
-        sc.nextLine();
 
         System.out.print("Enter Programme: ");
         programme = sc.nextLine();

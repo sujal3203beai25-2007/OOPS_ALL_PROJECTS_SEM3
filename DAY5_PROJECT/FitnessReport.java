@@ -1,15 +1,17 @@
+//DAY5 => PROJECT 1
+
 package DAY5_PROJECT;
 
 import java.util.Scanner;
 
 public class FitnessReport {
 
-    // Method to calculate BMI
+   
     public static double calculateBMI(double weight, double height) {
         return weight / (height * height);
     }
 
-    // Method to return BMI category
+   
     public static String getBMICategory(double bmi) {
 
         if (bmi < 18.5) {
@@ -27,33 +29,33 @@ public class FitnessReport {
 
         Scanner sc = new Scanner(System.in);
 
-        // Read input
+      
         System.out.print("Enter Weight (kg): ");
         double weight = sc.nextDouble();
 
         System.out.print("Enter Height (metres): ");
         double height = sc.nextDouble();
 
-        // Validation
+       
         if (weight <= 0 || height <= 0) {
             System.out.println("Error: Weight and height must be greater than zero.");
             sc.close();
             return;
         }
 
-        // Call methods
+       
         double bmi = calculateBMI(weight, height);
         String category = getBMICategory(bmi);
 
-        // Display report
-        System.out.println();
+     
+        
         System.out.println("========================================");
         System.out.println("          FITNESS REPORT");
         System.out.println("========================================");
         System.out.printf("BMI            : %.2f%n", bmi);
         System.out.println("Category       : " + category);
 
-        // Recommendation
+        
         if (category.equals("Underweight")) {
             System.out.println("Recommendation : Increase nutritious food intake and exercise regularly.");
         } else if (category.equals("Normal")) {
@@ -66,6 +68,6 @@ public class FitnessReport {
 
         System.out.println("========================================");
 
-        sc.close();
+      
     }
 }

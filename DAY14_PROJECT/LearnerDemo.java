@@ -1,3 +1,5 @@
+// DAY14 => PROJECT 1
+
 package DAY14_PROJECT;
 
 
@@ -10,7 +12,7 @@ class Learner {
     double amountPaid;
     int[] attendance = new int[7];
 
-    // Constructor
+   
     Learner(String learnerId, String name, double courseFee,
             double amountPaid, int[] attendance) {
 
@@ -24,12 +26,12 @@ class Learner {
         }
     }
 
-    // Calculate Pending Fee
+
     double calculatePendingFee() {
         return courseFee - amountPaid;
     }
 
-    // Calculate Attendance Percentage
+  
     double calculateAttendancePercentage() {
         int present = 0;
 
@@ -42,7 +44,7 @@ class Learner {
         return (present * 100.0) / 7;
     }
 
-    // Check Certificate Eligibility
+
     String isCertificateEligible() {
 
         if (calculatePendingFee() > 0) {
@@ -56,7 +58,7 @@ class Learner {
         return "Eligible";
     }
 
-    // Display Learner Report
+
     void displayReport() {
 
         System.out.println("\nLEARNER REPORT");
@@ -147,6 +149,6 @@ public class LearnerDemo {
             learners[i].displayReport();
         }
 
-        sc.close();
+  
     }
 }

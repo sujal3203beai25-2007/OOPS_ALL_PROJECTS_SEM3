@@ -1,3 +1,5 @@
+//DAY12 => PROJECT 1
+
 package DAY12_PROJECT;
 
 
@@ -9,7 +11,7 @@ class Employee {
     String department;
     double salary;
 
-    // Step 2: Default Constructor
+
     Employee() {
         id = 0;
         name = "Not Assigned";
@@ -17,7 +19,7 @@ class Employee {
         salary = 0.0;
     }
 
-    // Step 3: Two-Parameter Constructor
+
     Employee(String name, double salary) {
         this.id = 0;
         this.name = name;
@@ -25,7 +27,7 @@ class Employee {
         this.salary = salary;
     }
 
-    // Step 4: Complete Parameterized Constructor
+
     Employee(int id, String name, String department, double salary) {
         this.id = id;
         this.name = name;
@@ -33,7 +35,7 @@ class Employee {
         this.salary = salary;
     }
 
-    // Display Method
+ 
     void displayEmployee() {
         System.out.println("ID: " + id);
         System.out.println("Name: " + name);
@@ -48,7 +50,7 @@ public class EmployeeDemo {
 
         Scanner sc = new Scanner(System.in);
 
-        // Step 5: Create one object using each constructor
+   
         Employee emp1 = new Employee();
 
         System.out.print("Enter Name for Employee 2: ");
@@ -68,7 +70,7 @@ public class EmployeeDemo {
 
         System.out.print("\nEnter ID for Employee 3: ");
         int id = sc.nextInt();
-        sc.nextLine(); // Consume newline
+        sc.nextLine(); 
 
         System.out.print("Enter Name: ");
         String name3 = sc.nextLine();
@@ -88,7 +90,7 @@ public class EmployeeDemo {
 
         Employee emp3 = new Employee(id, name3, dept, salary3);
 
-        // Step 6: Display all objects
+      
         System.out.println("\nEMPLOYEE DETAILS");
 
         System.out.println("Employee 1:");
@@ -100,6 +102,6 @@ public class EmployeeDemo {
         System.out.println("Employee 3:");
         emp3.displayEmployee();
 
-        sc.close();
+      
     }
 }

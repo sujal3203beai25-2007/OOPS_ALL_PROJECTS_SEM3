@@ -1,3 +1,5 @@
+//DAY13 => PROJECT 2
+
 package DAY13_PROJECT;
 
 
@@ -9,7 +11,7 @@ class Product {
     double price;
     int quantity;
 
-    // Parameterized Constructor using this keyword
+    
     Product(String productId, String name, double price, int quantity) {
         this.productId = productId;
         this.name = name;
@@ -17,12 +19,12 @@ class Product {
         this.quantity = quantity;
     }
 
-    // Method to calculate total value
+
     double calculateTotalValue() {
         return price * quantity;
     }
 
-    // Method to display product details
+
     void displayProduct() {
         System.out.println("\nPRODUCT BILL");
         System.out.println("Product: " + productId + " - " + name);
@@ -69,7 +71,7 @@ public class ProductDemo {
                 }
             } while (quantity < 0);
 
-            sc.nextLine(); // Consume newline
+            sc.nextLine();
 
             products[i] = new Product(productId, name, price, quantity);
         }
@@ -80,6 +82,6 @@ public class ProductDemo {
             products[i].displayProduct();
         }
 
-        sc.close();
+       
     }
 }

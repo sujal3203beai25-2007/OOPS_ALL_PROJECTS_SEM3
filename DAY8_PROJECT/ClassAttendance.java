@@ -1,3 +1,5 @@
+//DAY8 => PROJECT 1
+
 package DAY8_PROJECT;
 
 import java.util.Scanner;
@@ -6,7 +8,7 @@ public class ClassAttendance {
 
     static Scanner sc = new Scanner(System.in);
 
-    // Method to read attendance values
+  
     public static void readAttendance(double[] values) {
 
         for (int i = 0; i < values.length; i++) {
@@ -15,7 +17,7 @@ public class ClassAttendance {
                 System.out.print("Enter attendance of Student " + (i + 1) + " (0-100): ");
                 values[i] = sc.nextDouble();
 
-                // Validation
+             
                 if (values[i] >= 0 && values[i] <= 100) {
                     break;
                 } else {
@@ -25,7 +27,6 @@ public class ClassAttendance {
         }
     }
 
-    // Method to calculate class average
     public static double calculateAverage(double[] values) {
 
         double total = 0;
@@ -37,7 +38,6 @@ public class ClassAttendance {
         return total / values.length;
     }
 
-    // Method to count students below attendance limit
     public static int countShortage(double[] values, double limit) {
 
         int count = 0;
@@ -53,27 +53,25 @@ public class ClassAttendance {
 
     public static void main(String[] args) {
 
-        // Read number of students
+      
         System.out.print("Enter Number of Students: ");
         int n = sc.nextInt();
 
-        // Validation
+     
         if (n <= 0) {
             System.out.println("Error: Number of students must be greater than 0.");
             return;
         }
 
-        // Create array
         double[] attendance = new double[n];
 
-        // Call methods
+       
         readAttendance(attendance);
 
         double average = calculateAverage(attendance);
         int shortage = countShortage(attendance, 75);
 
-        // Display result
-        System.out.println();
+       
         System.out.println("==================================");
         System.out.println("      CLASS ATTENDANCE");
         System.out.println("==================================");
@@ -88,6 +86,6 @@ public class ClassAttendance {
         System.out.println("Students Below 75% : " + shortage);
         System.out.println("==================================");
 
-        sc.close();
+       
     }
 }

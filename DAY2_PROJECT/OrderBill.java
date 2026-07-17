@@ -1,4 +1,4 @@
-//DAY2 => PROJECT 3
+//DAY2 => PROJECT 1
 
 package DAY2_PROJECT;
 

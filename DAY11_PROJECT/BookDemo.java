@@ -1,3 +1,5 @@
+//DAY11 => PROJECT 2
+
 package DAY11_PROJECT;
 
 
@@ -9,7 +11,7 @@ class Book {
     String author;
     boolean isIssued;
 
-    // Method to read book details
+   
     void readData(Scanner sc) {
         System.out.print("Enter Book ID: ");
         bookId = sc.nextLine().trim();
@@ -20,10 +22,10 @@ class Book {
         System.out.print("Enter Author Name: ");
         author = sc.nextLine().trim();
 
-        isIssued = false; // Initially available
+        isIssued = false;
     }
 
-    // Method to issue book
+   
     void issueBook() {
         if (isIssued) {
             System.out.println("Book is already issued.");
@@ -33,7 +35,7 @@ class Book {
         }
     }
 
-    // Method to return book
+
     void returnBook() {
         if (!isIssued) {
             System.out.println("Book is already available.");
@@ -43,7 +45,7 @@ class Book {
         }
     }
 
-    // Method to display book details
+
     void displayBook() {
         System.out.println("\nBOOK DETAILS");
         System.out.println("Book ID: " + bookId);
@@ -63,7 +65,7 @@ public class BookDemo {
 
         Scanner sc = new Scanner(System.in);
 
-        // Step 5: Create multiple book objects
+       
         Book book1 = new Book();
         Book book2 = new Book();
 
@@ -73,26 +75,25 @@ public class BookDemo {
         System.out.println("\nEnter Details of Book 2");
         book2.readData(sc);
 
-        // Step 6: Demonstrate operations on Book 1
+      
         System.out.println("\n--- Operations on Book 1 ---");
         book1.issueBook();
         book1.displayBook();
 
-        // Invalid operation
+
         book1.issueBook();
 
         book1.returnBook();
         book1.displayBook();
 
-        // Invalid operation
         book1.returnBook();
 
-        // Demonstrate operations on Book 2
+
         System.out.println("\n--- Operations on Book 2 ---");
         book2.displayBook();
         book2.issueBook();
         book2.displayBook();
 
-        sc.close();
+       
     }
 }

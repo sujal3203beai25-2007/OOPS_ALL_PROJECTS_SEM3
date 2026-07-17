@@ -1,3 +1,5 @@
+//DAY12 => PROJECT 3
+
 package DAY12_PROJECT;
 
 import java.util.Scanner;
@@ -8,7 +10,7 @@ class Room {
     double dailyRate;
     boolean available;
 
-    // Step 2: Parameterized Constructor
+ 
     Room(int roomNumber, String roomType, double dailyRate, boolean available) {
         this.roomNumber = roomNumber;
         this.roomType = roomType;
@@ -16,7 +18,7 @@ class Room {
         this.available = available;
     }
 
-    // Step 3 & 4: Book Room
+  
     void bookRoom(int days) {
         if (!available) {
             System.out.println("Room " + roomNumber + " is already booked.");
@@ -33,7 +35,7 @@ class Room {
         System.out.println("Status: Booked");
     }
 
-    // Display Room Status
+   
     void displayRoom() {
         System.out.println("\nRoom Number: " + roomNumber);
         System.out.println("Room Type: " + roomType);
@@ -52,13 +54,13 @@ public class RoomDemo {
 
         Scanner sc = new Scanner(System.in);
 
-        // Step 5: Create multiple room objects
+       
         Room room1 = new Room(305, "Deluxe", 2500, true);
         Room room2 = new Room(401, "Suite", 4000, true);
 
         int days;
 
-        // Booking Room 1
+    
         System.out.print("Enter Stay Days for Room 305: ");
         do {
             days = sc.nextInt();
@@ -70,10 +72,10 @@ public class RoomDemo {
 
         room1.bookRoom(days);
 
-        // Invalid booking attempt
+      
         room1.bookRoom(2);
 
-        // Booking Room 2
+   
         System.out.print("\nEnter Stay Days for Room 401: ");
         do {
             days = sc.nextInt();
@@ -89,6 +91,6 @@ public class RoomDemo {
         room1.displayRoom();
         room2.displayRoom();
 
-        sc.close();
+        
     }
 }

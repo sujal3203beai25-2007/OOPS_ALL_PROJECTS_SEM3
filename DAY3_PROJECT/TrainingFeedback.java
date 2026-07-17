@@ -1,3 +1,5 @@
+//DAY3 => PROJECT 3
+
 package DAY3_PROJECT;
 
 import java.util.Scanner;
@@ -8,7 +10,7 @@ public class TrainingFeedback {
 
         Scanner sc = new Scanner(System.in);
 
-        // ================= INPUT SECTION =================
+      
 
         System.out.print("Enter Student Name: ");
         String studentName = sc.nextLine();
@@ -22,24 +24,23 @@ public class TrainingFeedback {
         System.out.print("Enter Practical Work Rating (1-5): ");
         int practicalRating = sc.nextInt();
 
-        // Validation
+       
         if (contentRating < 1 || contentRating > 5 ||
             explanationRating < 1 || explanationRating > 5 ||
             practicalRating < 1 || practicalRating > 5) {
 
             System.out.println("Error: Ratings must be between 1 and 5.");
-            sc.close();
             return;
         }
 
-        // ================= PROCESSING SECTION =================
+       
 
         int totalRating = contentRating + explanationRating + practicalRating;
         double averageRating = totalRating / 3.0;
 
-        // ================= OUTPUT SECTION =================
+       
 
-        System.out.println();
+   
         System.out.println("====================================");
         System.out.println("       TRAINING FEEDBACK");
         System.out.println("====================================");
@@ -50,6 +51,5 @@ public class TrainingFeedback {
         System.out.printf("Average Rating : %.2f/5%n", averageRating);
         System.out.println("====================================");
 
-        sc.close();
     }
 }

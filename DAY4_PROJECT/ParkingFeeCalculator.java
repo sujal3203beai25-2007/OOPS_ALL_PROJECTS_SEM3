@@ -1,3 +1,5 @@
+//DAY4 => PROJECT 3
+
 package DAY4_PROJECT;
 
 import java.util.Scanner;
@@ -13,26 +15,26 @@ public class ParkingFeeCalculator {
         int fee = 0;
         String vehicleName = "";
 
-        // Display vehicle types
+      
         System.out.println("===== VEHICLE TYPES =====");
         System.out.println("1. Two-Wheeler");
         System.out.println("2. Car");
 
-        // Read input
+        
         System.out.print("Enter Vehicle Type (1 or 2): ");
         vehicleType = sc.nextInt();
 
         System.out.print("Enter Parking Hours (1-12): ");
         parkingHours = sc.nextInt();
 
-        // Validate parking hours
+       
         if (parkingHours < 1 || parkingHours > 12) {
             System.out.println("Error: Parking hours must be between 1 and 12.");
             sc.close();
             return;
         }
 
-        // Calculate fee
+     
         switch (vehicleType) {
 
             case 1:
@@ -61,7 +63,7 @@ public class ParkingFeeCalculator {
                 return;
         }
 
-        // Display result
+      
         System.out.println();
         System.out.println("==============================");
         System.out.println("        PARKING FEE");
@@ -71,6 +73,6 @@ public class ParkingFeeCalculator {
         System.out.println("Fee     : Rs. " + fee);
         System.out.println("==============================");
 
-        sc.close();
+        
     }
 }

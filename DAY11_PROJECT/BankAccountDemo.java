@@ -1,3 +1,5 @@
+//DAY11 => PROJECT 1
+
 package DAY11_PROJECT;
 
 import java.util.Scanner;
@@ -7,17 +9,17 @@ class BankAccount {
     String holderName;
     double balance;
 
-    // Method to read account details
+   
     void readData(Scanner sc) {
 
         System.out.print("Enter Account Number: ");
         accountNumber = sc.nextInt();
-        sc.nextLine(); // Consume newline
+        sc.nextLine();
 
         System.out.print("Enter Holder Name: ");
         holderName = sc.nextLine();
 
-        // Validation for opening balance
+        
         do {
             System.out.print("Enter Opening Balance: ");
             balance = sc.nextDouble();
@@ -28,7 +30,7 @@ class BankAccount {
         } while (balance < 0);
     }
 
-    // Method to deposit money
+    
     void deposit(double amount) {
         if (amount > 0) {
             balance = balance + amount;
@@ -38,7 +40,7 @@ class BankAccount {
         }
     }
 
-    // Method to withdraw money
+   
     void withdraw(double amount) {
         if (amount <= 0) {
             System.out.println("Invalid Withdrawal Amount.");
@@ -50,7 +52,7 @@ class BankAccount {
         }
     }
 
-    // Method to display account details
+
     void displayAccount() {
         System.out.println("\nACCOUNT SUMMARY");
         System.out.println("Account Number: " + accountNumber);
@@ -64,7 +66,7 @@ public class BankAccountDemo {
 
         Scanner sc = new Scanner(System.in);
 
-        // Step 5: Create two account objects
+       
         BankAccount account1 = new BankAccount();
         BankAccount account2 = new BankAccount();
 
@@ -96,6 +98,6 @@ public class BankAccountDemo {
 
         account2.displayAccount();
 
-        sc.close();
+       
     }
 }

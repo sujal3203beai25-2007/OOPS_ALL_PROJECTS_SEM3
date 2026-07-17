@@ -1,3 +1,5 @@
+// DAY7 => PROJECT 1
+
 package DAY7_PROJECT;
 
 
@@ -9,7 +11,7 @@ public class ExpenseReport {
 
         Scanner sc = new Scanner(System.in);
 
-        // Create a double array of size 7
+        
         double[] expenses = new double[7];
 
         double totalSpending = 0;
@@ -17,7 +19,7 @@ public class ExpenseReport {
         double budgetLimit;
         int daysAboveBudget = 0;
 
-        // Read expenses for 7 days
+     
         for (int i = 0; i < 7; i++) {
 
             while (true) {
@@ -32,7 +34,7 @@ public class ExpenseReport {
             }
         }
 
-        // Read daily budget limit
+       
         while (true) {
             System.out.print("Enter Daily Budget Limit: Rs. ");
             budgetLimit = sc.nextDouble();
@@ -44,7 +46,7 @@ public class ExpenseReport {
             }
         }
 
-        // Calculate total spending and count days above budget
+       
         for (int i = 0; i < 7; i++) {
 
             totalSpending = totalSpending + expenses[i];
@@ -54,11 +56,11 @@ public class ExpenseReport {
             }
         }
 
-        // Calculate average
+    
         averageSpending = totalSpending / 7;
 
-        // Display report
-        System.out.println();
+      
+       
         System.out.println("==================================");
         System.out.println("        EXPENSE REPORT");
         System.out.println("==================================");
@@ -74,6 +76,6 @@ public class ExpenseReport {
         System.out.println("Days Above Budget        : " + daysAboveBudget);
         System.out.println("==================================");
 
-        sc.close();
+     
     }
 }

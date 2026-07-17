@@ -1,3 +1,5 @@
+// DAY14 => PROJECT 3
+
 package DAY14_PROJECT;
 
 
@@ -9,7 +11,7 @@ class Student {
     int[] marks = new int[5];
     int attendance;
 
-    // Constructor
+   
     Student(int rollNo, String name, int[] marks, int attendance) {
         this.rollNo = rollNo;
         this.name = name;
@@ -21,7 +23,7 @@ class Student {
         this.attendance = attendance;
     }
 
-    // Calculate Total
+    
     int calculateTotal() {
         int total = 0;
 
@@ -32,12 +34,12 @@ class Student {
         return total;
     }
 
-    // Calculate Average
+    
     double calculateAverage() {
         return calculateTotal() / 5.0;
     }
 
-    // Result
+  
     String getResult() {
         for (int i = 0; i < 5; i++) {
             if (marks[i] < 35) {
@@ -47,7 +49,7 @@ class Student {
         return "PASS";
     }
 
-    // Attendance Status
+   
     String getAttendanceStatus() {
         if (attendance >= 75) {
             return "Satisfactory";
@@ -56,7 +58,7 @@ class Student {
         }
     }
 
-    // Display Report
+
     void displayReport() {
         System.out.printf("%d %s - Total: %d, Average: %.2f, Result: %s, Attendance: %s\n",
                 rollNo,
@@ -88,7 +90,7 @@ public class StudentReportDemo {
 
         Student[] students = new Student[n];
 
-        // Create and Fill Objects
+    
         for (int i = 0; i < n; i++) {
 
             System.out.println("\nEnter Details of Student " + (i + 1));
@@ -133,7 +135,7 @@ public class StudentReportDemo {
             students[i] = new Student(roll, name, marks, attendance);
         }
 
-        // Print Report
+       
         System.out.println("\nCLASS REPORT");
 
         int classTotal = 0;
@@ -145,6 +147,6 @@ public class StudentReportDemo {
 
         System.out.println("\nClass Total Marks = " + classTotal);
 
-        sc.close();
+       
     }
 }

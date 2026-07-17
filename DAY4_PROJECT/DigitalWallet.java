@@ -1,3 +1,5 @@
+//DAY4 => PROJECT 2
+
 package DAY4_PROJECT;
 
 import java.util.Scanner;
@@ -8,14 +10,14 @@ public class DigitalWallet {
 
         Scanner sc = new Scanner(System.in);
 
-        // Initialize wallet balance
+       
         double balance = 1000.00;
         double amount;
         int choice;
 
         do {
 
-            // Display menu
+          
             System.out.println("\n==============================");
             System.out.println("      DIGITAL WALLET");
             System.out.println("==============================");
@@ -72,6 +74,6 @@ public class DigitalWallet {
 
         } while (choice != 4);
 
-        sc.close();
+        
     }
 }

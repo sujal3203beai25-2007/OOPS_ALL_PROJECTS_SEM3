@@ -1,3 +1,5 @@
+// DAY11 => PROJECT 3
+
 package DAY11_PROJECT;
 import java.util.Scanner;
 
@@ -8,17 +10,17 @@ class Student {
     int attendance;
     String result;
 
-    // Method to read data
+  
     void readData(Scanner sc) {
 
         System.out.print("Enter Roll Number: ");
         rollNo = sc.nextInt();
-        sc.nextLine(); // Consume newline
+        sc.nextLine(); 
 
         System.out.print("Enter Name: ");
         name = sc.nextLine();
 
-        // Validation for marks
+       
         do {
             System.out.print("Enter Marks (0-100): ");
             marks = sc.nextInt();
@@ -28,7 +30,7 @@ class Student {
             }
         } while (marks < 0 || marks > 100);
 
-        // Validation for attendance
+       
         do {
             System.out.print("Enter Attendance (0-100): ");
             attendance = sc.nextInt();
@@ -38,10 +40,10 @@ class Student {
             }
         } while (attendance < 0 || attendance > 100);
 
-        sc.nextLine(); // Consume newline
+        sc.nextLine(); 
     }
 
-    // Method to calculate result
+    
     void calculateResult() {
         if (marks >= 40) {
             result = "PASS";
@@ -50,7 +52,7 @@ class Student {
         }
     }
 
-    // Method to display student profile
+   
     void displayProfile() {
         System.out.println(rollNo + " - " + name +
                 " - Marks: " + marks +
@@ -66,7 +68,6 @@ public class StudentDemo {
 
         int n;
 
-        // Validation for number of students
         do {
             System.out.print("Enter Number of Students (minimum 3): ");
             n = sc.nextInt();
@@ -78,7 +79,7 @@ public class StudentDemo {
 
         Student[] students = new Student[n];
 
-        // Create objects and call methods
+      
         for (int i = 0; i < n; i++) {
             System.out.println("\nEnter Details of Student " + (i + 1));
 
@@ -87,13 +88,13 @@ public class StudentDemo {
             students[i].calculateResult();
         }
 
-        // Display all profiles
+       
         System.out.println("\nSTUDENT PROFILES");
 
         for (int i = 0; i < n; i++) {
             students[i].displayProfile();
         }
 
-        sc.close();
+       
     }
 }

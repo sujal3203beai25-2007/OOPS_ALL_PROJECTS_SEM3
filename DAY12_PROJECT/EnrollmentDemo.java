@@ -1,3 +1,5 @@
+//DAY12 => PROJECT 2
+
 package DAY12_PROJECT;
 
 import java.util.Scanner;
@@ -9,7 +11,7 @@ class Enrollment {
     double fee;
     String paymentStatus;
 
-    // Step 2: Complete Constructor
+   
     Enrollment(String enrollmentId, String learnerName,
                String courseName, double fee, String paymentStatus) {
 
@@ -20,14 +22,14 @@ class Enrollment {
         this.paymentStatus = paymentStatus;
     }
 
-    // Step 3 & 4: Constructor Chaining using this()
+  
     Enrollment(String enrollmentId, String learnerName,
                String courseName, double fee) {
 
         this(enrollmentId, learnerName, courseName, fee, "Pending");
     }
 
-    // Display Method
+
     void displayEnrollment() {
         System.out.println("\nENROLLMENT RECORD");
         System.out.println("ID: " + enrollmentId);
@@ -43,7 +45,7 @@ public class EnrollmentDemo {
 
         Scanner sc = new Scanner(System.in);
 
-        // Object 1 (Payment Status omitted)
+      
         System.out.println("Enter Details for Enrollment 1");
 
         System.out.print("Enrollment ID: ");
@@ -69,7 +71,7 @@ public class EnrollmentDemo {
 
         Enrollment e1 = new Enrollment(id1, learner1, course1, fee1);
 
-        // Object 2 (Payment Status provided)
+
         System.out.println("\nEnter Details for Enrollment 2");
 
         System.out.print("Enrollment ID: ");
@@ -98,10 +100,10 @@ public class EnrollmentDemo {
 
         Enrollment e2 = new Enrollment(id2, learner2, course2, fee2, status);
 
-        // Display Records
+  
         e1.displayEnrollment();
         e2.displayEnrollment();
 
-        sc.close();
+       
     }
 }

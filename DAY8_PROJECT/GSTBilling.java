@@ -1,16 +1,18 @@
+//DAY7 => PROJECT 2
+
 package DAY8_PROJECT;
 
 import java.util.Scanner;
 
 public class GSTBilling {
 
-    // Method to create a new array with GST-added prices
+  
     public static double[] addTax(double[] prices, double taxRate) {
 
-        // Create a new array of the same length
+       
         double[] newPrices = new double[prices.length];
 
-        // Calculate GST-adjusted prices
+       
         for (int i = 0; i < prices.length; i++) {
             newPrices[i] = prices[i] + (prices[i] * taxRate / 100);
         }
@@ -22,21 +24,21 @@ public class GSTBilling {
 
         Scanner sc = new Scanner(System.in);
 
-        // Read number of items
+
         System.out.print("Enter Number of Items: ");
         int n = sc.nextInt();
 
-        // Validation
+       
         if (n <= 0) {
             System.out.println("Error: Number of items must be greater than 0.");
-            sc.close();
+         
             return;
         }
 
-        // Create original prices array
+       
         double[] prices = new double[n];
 
-        // Read original prices
+    
         for (int i = 0; i < n; i++) {
 
             while (true) {
@@ -51,21 +53,20 @@ public class GSTBilling {
             }
         }
 
-        // Read GST percentage
         System.out.print("Enter GST Percentage: ");
         double gst = sc.nextDouble();
 
         if (gst < 0) {
             System.out.println("Error: GST percentage cannot be negative.");
-            sc.close();
+           
             return;
         }
 
-        // Call method
+      
         double[] gstPrices = addTax(prices, gst);
 
-        // Display results
-        System.out.println();
+      
+       
         System.out.println("==============================================");
         System.out.println("              BILLING SYSTEM");
         System.out.println("==============================================");
@@ -82,9 +83,8 @@ public class GSTBilling {
             System.out.printf("%.2f ", gstPrices[i]);
         }
 
-        System.out.println();
         System.out.println("==============================================");
 
-        sc.close();
+      
     }
 }

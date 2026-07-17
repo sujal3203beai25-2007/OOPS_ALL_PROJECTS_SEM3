@@ -1,3 +1,5 @@
+//DAY10 => PROJECT 3
+
 package DAY10_PROJECT;
 
 import java.util.Scanner;
@@ -6,11 +8,11 @@ public class TextAnalysis {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        // Step 1: Read the complete sentence
+       
         System.out.print("Enter Feedback: ");
         String feedback = sc.nextLine();
 
-        // Step 2: Convert to lowercase
+       
         feedback = feedback.toLowerCase();
 
         int vowels = 0;
@@ -19,11 +21,10 @@ public class TextAnalysis {
         int spaces = 0;
         int otherSymbols = 0;
 
-        // Step 3: Traverse the string using charAt()
+
         for (int i = 0; i < feedback.length(); i++) {
             char ch = feedback.charAt(i);
 
-            // Step 4: Classify each character
             if (Character.isLetter(ch)) {
                 if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
                     vowels++;
@@ -39,7 +40,7 @@ public class TextAnalysis {
             }
         }
 
-        // Step 5 & 6: Display all counts
+       
         System.out.println("\nTEXT ANALYSIS");
         System.out.println("Vowels: " + vowels);
         System.out.println("Consonants: " + consonants);
@@ -47,6 +48,6 @@ public class TextAnalysis {
         System.out.println("Spaces: " + spaces);
         System.out.println("Other Symbols: " + otherSymbols);
 
-        sc.close();
+       
     }
 }

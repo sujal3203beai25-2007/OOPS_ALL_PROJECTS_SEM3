@@ -1,3 +1,5 @@
+//DAY13 => PROJECT 1 
+
 package DAY13_PROJECT;
 
 
@@ -8,14 +10,14 @@ class CartItem {
     double unitPrice;
     int quantity;
 
-    // Step 1: Parameterized Constructor
+    
     CartItem(String itemName, double unitPrice, int quantity) {
         this.itemName = itemName;
         this.unitPrice = unitPrice;
         this.quantity = quantity;
     }
 
-    // Step 2, 3 & 4: Update quantity and return current object
+
     CartItem updateQuantity(int quantity) {
         if (quantity > 0) {
             this.quantity = quantity;
@@ -25,12 +27,12 @@ class CartItem {
         return this;
     }
 
-    // Step 5: Calculate total amount
+
     double calculateAmount() {
         return unitPrice * quantity;
     }
 
-    // Display item details
+  
     void displayItem() {
         System.out.println("\nCART ITEM");
         System.out.println("Item: " + itemName);
@@ -80,10 +82,10 @@ public class CartItemDemo {
             }
         } while (updatedQuantity <= 0);
 
-        // Step 6: Demonstrate method chaining
+       
         item.updateQuantity(updatedQuantity)
             .displayItem();
 
-        sc.close();
+     
     }
 }

@@ -1,3 +1,5 @@
+//DAY3 => PROJECT 2
+
 package DAY3_PROJECT;
 
 import java.util.Scanner;
@@ -8,14 +10,14 @@ public class CafeteriaReceipt {
 
         Scanner sc = new Scanner(System.in);
 
-        // Declare variables
+        
         String itemName;
         double unitPrice;
         int quantity;
         double gstRate;
         double subtotal, gstAmount, grandTotal;
 
-        // Read item details
+       
         System.out.print("Enter Item Name: ");
         itemName = sc.nextLine();
 
@@ -28,7 +30,7 @@ public class CafeteriaReceipt {
         System.out.print("Enter GST Rate (%): ");
         gstRate = sc.nextDouble();
 
-        // Validation
+   
         if (unitPrice < 0) {
             System.out.println("Error: Unit price cannot be negative.");
             sc.close();
@@ -47,12 +49,12 @@ public class CafeteriaReceipt {
             return;
         }
 
-        // Calculations
+      
         subtotal = unitPrice * quantity;
         gstAmount = subtotal * gstRate / 100;
         grandTotal = subtotal + gstAmount;
 
-        // Display receipt
+        
         System.out.println();
         System.out.println("====================================");
         System.out.println("        CAFETERIA RECEIPT");
@@ -63,6 +65,6 @@ public class CafeteriaReceipt {
         System.out.printf("Grand Total   : Rs. %.2f\n", grandTotal);
         System.out.println("====================================");
 
-        sc.close();
+        
     }
 }

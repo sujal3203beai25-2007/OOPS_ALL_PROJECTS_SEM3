@@ -1,18 +1,20 @@
+//DAY6 => PROJECT 3
+
 package DAY6_PROJECT;
 
 import java.util.Scanner;
 
 public class ElectricityEstimate {
 
-    // Per-unit electricity rate
+   
     static final double RATE_PER_UNIT = 6.0;
 
-    // Method for Hostel Room
+    
     public static double calculateBill(int units) {
         return units * RATE_PER_UNIT;
     }
 
-    // Overloaded Method for Laboratory
+    
     public static double calculateBill(int units, double equipmentCharge) {
         return (units * RATE_PER_UNIT) + equipmentCharge;
     }
@@ -27,7 +29,7 @@ public class ElectricityEstimate {
         double energyCharge;
         double totalBill;
 
-        // Display menu
+        
         System.out.println("===== CONSUMER TYPES =====");
         System.out.println("1. Hostel Room");
         System.out.println("2. Laboratory");
@@ -38,10 +40,10 @@ public class ElectricityEstimate {
         System.out.print("Enter Units Consumed: ");
         units = sc.nextInt();
 
-        // Validation
+        
         if (units < 0) {
             System.out.println("Error: Units cannot be negative.");
-            sc.close();
+           
             return;
         }
 
@@ -51,7 +53,7 @@ public class ElectricityEstimate {
 
                 totalBill = calculateBill(units);
 
-                System.out.println();
+         
                 System.out.println("==================================");
                 System.out.println("    ELECTRICITY ESTIMATE");
                 System.out.println("==================================");
@@ -67,14 +69,14 @@ public class ElectricityEstimate {
 
                 if (equipmentCharge < 0) {
                     System.out.println("Error: Equipment charge cannot be negative.");
-                    sc.close();
+                    
                     return;
                 }
 
                 energyCharge = units * RATE_PER_UNIT;
                 totalBill = calculateBill(units, equipmentCharge);
 
-                System.out.println();
+               
                 System.out.println("==================================");
                 System.out.println("    ELECTRICITY ESTIMATE");
                 System.out.println("==================================");
@@ -88,6 +90,6 @@ public class ElectricityEstimate {
                 System.out.println("Error: Invalid consumer type.");
         }
 
-        sc.close();
+       
     }
 }

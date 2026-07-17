@@ -1,3 +1,5 @@
+//DAY7 => PROJECT 2
+
 package DAY7_PROJECT;
 
 import java.util.Scanner;
@@ -8,7 +10,7 @@ public class MarksDashboard {
 
         Scanner sc = new Scanner(System.in);
 
-        // Create an integer array of size 5
+       
         int[] marks = new int[5];
 
         int total = 0;
@@ -16,7 +18,7 @@ public class MarksDashboard {
         int failedSubjects = 0;
         double average;
 
-        // Read marks with validation
+       
         for (int i = 0; i < 5; i++) {
 
             while (true) {
@@ -31,7 +33,7 @@ public class MarksDashboard {
             }
         }
 
-        // Traverse array once to calculate total, passed and failed subjects
+    
         for (int i = 0; i < 5; i++) {
 
             total = total + marks[i];
@@ -43,11 +45,11 @@ public class MarksDashboard {
             }
         }
 
-        // Calculate average
+       
         average = total / 5.0;
 
-        // Display result
-        System.out.println();
+     
+      
         System.out.println("=================================");
         System.out.println("       MARKS DASHBOARD");
         System.out.println("=================================");
@@ -57,7 +59,7 @@ public class MarksDashboard {
             System.out.print(marks[i] + " ");
         }
 
-        System.out.println();
+   
         System.out.println("---------------------------------");
         System.out.println("Total            : " + total);
         System.out.printf("Average          : %.2f%n", average);
@@ -65,6 +67,6 @@ public class MarksDashboard {
         System.out.println("Failed Subjects  : " + failedSubjects);
         System.out.println("=================================");
 
-        sc.close();
+       
     }
 }

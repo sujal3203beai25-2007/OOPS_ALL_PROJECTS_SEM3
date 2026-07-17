@@ -1,3 +1,5 @@
+//DAY13 => PROJECT 3
+
 package DAY13_PROJECT;
 
 import java.util.Scanner;
@@ -8,7 +10,7 @@ class Session {
     String trainer;
     String room;
 
-    // Step 2: Complete Constructor
+
     Session(String topic, int duration, String trainer, String room) {
         this.topic = topic;
         this.duration = duration;
@@ -16,17 +18,17 @@ class Session {
         this.room = room;
     }
 
-    // Step 3 & 4: Constructor with Topic and Duration
+ 
     Session(String topic, int duration) {
         this(topic, duration, "Not Assigned", "Not Assigned");
     }
 
-    // Constructor with Topic only
+
     Session(String topic) {
         this(topic, 1);
     }
 
-    // Display Method
+
     void displaySession() {
         System.out.println("\nSESSION DETAILS");
         System.out.println("Topic: " + topic);
@@ -41,13 +43,12 @@ public class SessionDemo {
 
         Scanner sc = new Scanner(System.in);
 
-        // Object 1 - Topic only
+  
         System.out.print("Enter Topic for Session 1: ");
         String topic1 = sc.nextLine();
 
         Session s1 = new Session(topic1);
 
-        // Object 2 - Topic and Duration
         System.out.print("\nEnter Topic for Session 2: ");
         String topic2 = sc.nextLine();
 
@@ -65,7 +66,7 @@ public class SessionDemo {
 
         Session s2 = new Session(topic2, duration2);
 
-        // Object 3 - Complete Details
+    
         System.out.println("\nEnter Complete Details for Session 3");
 
         System.out.print("Topic: ");
@@ -91,13 +92,13 @@ public class SessionDemo {
 
         Session s3 = new Session(topic3, duration3, trainer, room);
 
-        // Display all objects
+
         System.out.println("\nSESSION RECORDS");
 
         s1.displaySession();
         s2.displaySession();
         s3.displaySession();
 
-        sc.close();
+       
     }
 }

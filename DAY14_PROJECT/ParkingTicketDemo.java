@@ -1,3 +1,5 @@
+// DAY14 => PROJECT 2
+
 package DAY14_PROJECT;
 
 
@@ -8,7 +10,7 @@ class Vehicle {
     int vehicleType;
     int hours;
 
-    // Constructor
+   
     Vehicle(String vehicleNumber, int vehicleType, int hours) {
         this.vehicleNumber = vehicleNumber;
         this.vehicleType = vehicleType;
@@ -20,31 +22,31 @@ class ParkingTicket {
     Vehicle vehicle;
     double fee;
 
-    // Constructor
+  
     ParkingTicket(Vehicle vehicle) {
         this.vehicle = vehicle;
         calculateFee();
     }
 
-    // Calculate Parking Fee
+   
     void calculateFee() {
 
         if (vehicle.vehicleType == 1) {
-            // Two-Wheeler
+           
             if (vehicle.hours <= 2)
                 fee = 10;
             else
                 fee = 10 + (vehicle.hours - 2) * 10;
         }
         else if (vehicle.vehicleType == 2) {
-            // Car
+           
             if (vehicle.hours <= 2)
                 fee = 30;
             else
                 fee = 30 + (vehicle.hours - 2) * 20;
         }
         else {
-            // Bus/Truck
+            
             if (vehicle.hours <= 2)
                 fee = 50;
             else
@@ -52,7 +54,7 @@ class ParkingTicket {
         }
     }
 
-    // Display Ticket
+   
     void displayTicket(int ticketNo) {
 
         String type = "";
@@ -69,7 +71,7 @@ class ParkingTicket {
         System.out.println("Vehicle Type   : " + type);
         System.out.println("Hours          : " + vehicle.hours);
         System.out.printf("Fee            : Rs. %.2f\n", fee);
-        System.out.println();
+       
     }
 }
 
@@ -93,7 +95,7 @@ public class ParkingTicketDemo {
 
         double totalRevenue = 0;
 
-        // Create Ticket Objects
+      
         for (int i = 0; i < n; i++) {
 
             System.out.println("\nVehicle " + (i + 1));
@@ -129,7 +131,7 @@ public class ParkingTicketDemo {
             totalRevenue += tickets[i].fee;
         }
 
-        // Display Tickets
+  
         System.out.println("\nPARKING TICKETS");
 
         for (int i = 0; i < n; i++) {
@@ -138,6 +140,6 @@ public class ParkingTicketDemo {
 
         System.out.printf("Total Revenue: Rs. %.2f\n", totalRevenue);
 
-        sc.close();
+      
     }
 }

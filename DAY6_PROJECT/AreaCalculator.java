@@ -1,20 +1,22 @@
+//DAY6 => PROJECT 1
+
 package DAY6_PROJECT;
 
 import java.util.Scanner;
 
 public class AreaCalculator {
 
-    // Method for Square
+  
     public static double area(double side) {
         return side * side;
     }
 
-    // Method for Rectangle
+   
     public static double area(double length, double width) {
         return length * width;
     }
 
-    // Method for Circle
+  
     public static double area(int radius) {
         return 3.14159 * radius * radius;
     }
@@ -27,7 +29,7 @@ public class AreaCalculator {
         double side, length, width, result;
         int radius;
 
-        // Display menu
+      
         System.out.println("===== AREA CALCULATOR =====");
         System.out.println("1. Square");
         System.out.println("2. Rectangle");
@@ -45,13 +47,12 @@ public class AreaCalculator {
 
                 if (side <= 0) {
                     System.out.println("Error: Side must be greater than 0.");
-                    sc.close();
-                    return;
+                     return;
                 }
 
                 result = area(side);
 
-                System.out.println();
+                
                 System.out.println("========== AREA RESULT ==========");
                 System.out.println("Shape : Square");
                 System.out.printf("Area  : %.2f square units%n", result);
@@ -73,7 +74,7 @@ public class AreaCalculator {
 
                 result = area(length, width);
 
-                System.out.println();
+               
                 System.out.println("========== AREA RESULT ==========");
                 System.out.println("Shape : Rectangle");
                 System.out.printf("Area  : %.2f square units%n", result);
@@ -92,7 +93,6 @@ public class AreaCalculator {
 
                 result = area(radius);
 
-                System.out.println();
                 System.out.println("========== AREA RESULT ==========");
                 System.out.println("Shape : Circle");
                 System.out.printf("Area  : %.2f square units%n", result);
@@ -102,6 +102,6 @@ public class AreaCalculator {
                 System.out.println("Invalid Choice.");
         }
 
-        sc.close();
+       
     }
 }
